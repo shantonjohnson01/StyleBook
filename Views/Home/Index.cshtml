@@ -1,0 +1,216 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<section class="hero-section">
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+        <div class="row align-items-center min-vh-75">
+
+            <div class="col-lg-7">
+
+                <span class="hero-label">
+                    PREMIUM BARBERSHOP & SALON
+                </span>
+
+                <h1>
+                    Your Style.<br />
+                    Your Time.<br />
+                    <span>Your Booking.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover professional grooming and styling
+                    services. Choose your favourite stylist and
+                    book your next appointment with ease.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a asp-controller="Appointments"
+                       asp-action="Create"
+                       class="btn btn-gold btn-lg">
+                        Book an Appointment
+                    </a>
+
+                    <a asp-controller="Services"
+                       asp-action="Index"
+                       class="btn btn-outline-light btn-lg">
+                        Explore Services
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="intro-section section-padding">
+    <div class="container">
+
+        <div class="text-center section-heading">
+
+            <span class="section-label">
+                WELCOME TO STYLEBOOK
+            </span>
+
+            <h2>
+                Look Good. Feel Confident.
+            </h2>
+
+            <p>
+                StyleBook connects you with professional
+                barbers and stylists, making it easier than
+                ever to take care of your appearance.
+            </p>
+
+        </div>
+
+        <div class="row g-4 mt-4">
+
+            <div class="col-md-4">
+                <div class="feature-card">
+                    <div class="feature-icon">01</div>
+
+                    <h4>Professional Services</h4>
+
+                    <p>
+                        Enjoy quality haircuts, fades,
+                        beard grooming and styling services.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-card">
+                    <div class="feature-icon">02</div>
+
+                    <h4>Expert Stylists</h4>
+
+                    <p>
+                        Find experienced professionals
+                        who understand your style and needs.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-card">
+                    <div class="feature-icon">03</div>
+
+                    <h4>Easy Online Booking</h4>
+
+                    <p>
+                        Select a service, choose a stylist
+                        and schedule an appointment online.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="services-preview section-padding">
+    <div class="container">
+
+        <div class="text-center section-heading">
+
+            <span class="section-label">
+                WHAT WE OFFER
+            </span>
+
+            <h2>Our Popular Services</h2>
+
+            <p>
+                Professional grooming and styling
+                designed around you.
+            </p>
+
+        </div>
+
+        <div class="row g-4 mt-4">
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="service-number">01</div>
+                    <h4>Classic Haircut</h4>
+                    <p>
+                        A clean, timeless haircut
+                        tailored to your preference.
+                    </p>
+                    <a asp-controller="Services"
+                       asp-action="Index">
+                        Explore Services →
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="service-number">02</div>
+                    <h4>Fade Haircut</h4>
+                    <p>
+                        Modern fades and precision
+                        cuts for a sharp appearance.
+                    </p>
+                    <a asp-controller="Services"
+                       asp-action="Index">
+                        Explore Services →
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <div class="service-number">03</div>
+                    <h4>Beard Grooming</h4>
+                    <p>
+                        Professional beard shaping
+                        and grooming.
+                    </p>
+                    <a asp-controller="Services"
+                       asp-action="Index">
+                        Explore Services →
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-5">
+            <a asp-controller="Services"
+               asp-action="Index"
+               class="btn btn-dark-gold">
+                View All Services
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<section class="booking-banner section-padding">
+    <div class="container text-center">
+
+        <span class="section-label">
+            YOUR NEXT LOOK STARTS HERE
+        </span>
+
+        <h2>Ready for a Fresh Look?</h2>
+
+        <p>
+            Don't wait. Schedule your next appointment
+            and let our professionals take care of you.
+        </p>
+
+        <a asp-controller="Appointments"
+           asp-action="Create"
+           class="btn btn-gold btn-lg">
+            Book Your Appointment
+        </a>
+
+    </div>
+</section>

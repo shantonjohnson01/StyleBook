@@ -1,0 +1,156 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - StyleBook</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark style-navbar">
+            <div class="container">
+
+                <a class="navbar-brand style-logo"
+                   asp-controller="Home"
+                   asp-action="Index">
+                    STYLE<span>BOOK</span>
+                </a>
+
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#mainNavigation"
+                        aria-controls="mainNavigation"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse"
+                     id="mainNavigation">
+
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="Home"
+                               asp-action="Index">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="Services"
+                               asp-action="Index">Services</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="Stylists"
+                               asp-action="Index">Our Stylists</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="Appointments"
+                               asp-action="Index">My Bookings</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="Home"
+                               asp-action="Privacy">Privacy</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <partial name="_LoginPartial" />
+                        </li>
+
+                        <li class="nav-item ms-lg-3">
+                            <a class="btn btn-gold"
+                               asp-controller="Appointments"
+                               asp-action="Create">
+                                Book Now
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <footer class="style-footer">
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-md-5">
+                    <h3 class="footer-logo">
+                        STYLE<span>BOOK</span>
+                    </h3>
+
+                    <p>
+                        Your Style. Your Time. Your Booking.
+                    </p>
+
+                    <p>
+                        Experience professional grooming,
+                        modern styling and effortless appointment
+                        booking with StyleBook.
+                    </p>
+                </div>
+
+                <div class="col-md-3">
+                    <h5>Quick Links</h5>
+
+                    <a asp-controller="Home"
+                       asp-action="Index">Home</a>
+
+                    <a asp-controller="Services"
+                       asp-action="Index">Services</a>
+
+                    <a asp-controller="Stylists"
+                       asp-action="Index">Stylists</a>
+
+                    <a asp-controller="Home"
+                       asp-action="Privacy">Privacy</a>
+                </div>
+
+                <div class="col-md-4">
+                    <h5>Contact Us</h5>
+                    <p>Email: info@stylebook.co.za</p>
+                    <p>Phone: +27 00 000 0000</p>
+                    <p>Hours: Monday - Saturday</p>
+                </div>
+
+            </div>
+
+            <hr />
+
+            <div class="text-center copyright">
+                &copy; @DateTime.Now.Year StyleBook.
+                All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>
